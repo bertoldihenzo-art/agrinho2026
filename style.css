@@ -1,0 +1,211 @@
+/* Estilos Gerais e Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #faf7f2;
+    color: #3d3a35;
+    line-height: 1.6;
+}
+
+/* Cabeçalho e Menu */
+header {
+    background-color: #556b2f; /* Verde Oliva */
+    color: #fefefa;
+    padding: 1.2rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+header h1 {
+    font-size: 1.4rem;
+}
+
+nav a {
+    color: #fefefa;
+    text-decoration: none;
+    margin-left: 1.5rem;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #dda15e; /* Tom terra / laranja suave */
+}
+
+/* Banner Principal (Hero) */
+.hero {
+    background: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)), url('https://images.unsplash.com/photo-1592417817098-8f3d6eb19675?q=80&w=1200') no-repeat center center/cover;
+    height: 50vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+    padding: 0 1rem;
+}
+
+.hero h2 {
+    font-size: 2.5rem;
+    margin-bottom: 0.8rem;
+    text-shadow: 1px 1px 4px rgba(0,0,0,0.6);
+}
+
+.hero p {
+    font-size: 1.1rem;
+    max-width: 600px;
+    text-shadow: 1px 1px 4px rgba(0,0,0,0.6);
+}
+
+/* Seção Sobre */
+.sobre {
+    max-width: 800px;
+    margin: 4rem auto;
+    padding: 0 1.5rem;
+    text-align: center;
+}
+
+.sobre h3 {
+    color: #556b2f;
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+}
+
+/* Seção de Produtos (Grid) */
+.produtos-container {
+    background-color: #e9edd6;
+    padding: 4rem 1rem;
+}
+
+.produtos {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.produtos h3 {
+    text-align: center;
+    color: #283618;
+    margin-bottom: 2rem;
+    font-size: 1.8rem;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+}
+
+.card {
+    background: #fefefa;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h4 {
+    color: #556b2f;
+    margin-bottom: 0.5rem;
+    font-size: 1.3rem;
+}
+
+/* Seção de Encomendas */
+.encomendas-container {
+    max-width: 600px;
+    margin: 4rem auto;
+    padding: 0 1.5rem;
+    text-align: center;
+}
+
+.encomendas-container h3 {
+    color: #283618;
+    font-size: 1.8rem;
+    margin-bottom: 0.5rem;
+}
+
+.formulario-encomenda {
+    background: white;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    margin-top: 1.5rem;
+    text-align: left;
+}
+
+.formulario-encomenda label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    color: #3d3a35;
+}
+
+.formulario-encomenda select {
+    width: 100%;
+    padding: 0.8rem;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+    margin-bottom: 1.5rem;
+    outline: none;
+}
+
+.total-box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #faf7f2;
+    padding: 1rem;
+    border-radius: 6px;
+    margin-bottom: 1.5rem;
+}
+
+.total-box strong {
+    font-size: 1.3rem;
+    color: #556b2f;
+}
+
+#btn-whatsapp {
+    width: 100%;
+    background-color: #25d366; /* Cor do WhatsApp */
+    color: white;
+    border: none;
+    padding: 1rem;
+    border-radius: 6px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+    text-align: center;
+}
+
+#btn-whatsapp:hover {
+    background-color: #1ebd58;
+}
+
+/* Rodapé */
+footer {
+    background-color: #283618;
+    color: #fefefa;
+    text-align: center;
+    padding: 1.5rem;
+    font-size: 0.9rem;
+}

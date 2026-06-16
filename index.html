@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sítio Raízes | Agricultura Familiar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🌾 Sítio Raízes</h1>
+        <nav>
+            <a href="#inicio">Início</a>
+            <a href="#sobre">História</a>
+            <a href="#produtos">Produtos</a>
+            <a href="#encomendas">Encomendas</a>
+        </nav>
+    </header>
+
+    <section id="inicio" class="hero">
+        <h2>Cultivado com Amor, Colhido com Respeito</h2>
+        <p>Alimentos frescos, orgânicos e sustentáveis produzidos localmente pela nossa família para a sua mesa.</p>
+    </section>
+
+    <section id="sobre" class="sobre">
+        <h3>Da Nossa Terra para a Sua Família</h3>
+        <p>No Sítio Raízes, acreditamos que o pequeno produtor é a base da alimentação saudável. Cuidamos de cada palmo de terra respeitando o tempo da natureza, garantindo que você receba o melhor da nossa colheita, sem intermediários.</p>
+    </section>
+
+    <section id="produtos" class="produtos-container">
+        <div class="produtos">
+            <h3>O Que Produzimos</h3>
+            <div class="grid">
+                <div class="card">
+                    <h4>Hortaliças Frescas</h4>
+                    <p>Alface, couve, rúcula e temperos colhidos no mesmo dia da entrega, garantindo a máxima crocância.</p>
+                </div>
+                <div class="card">
+                    <h4>Frutas da Estação</h4>
+                    <p>Respeitamos o ciclo natural do ano. Frutas colhidas maduras diretamente do pé, muito mais doces.</p>
+                </div>
+                <div class="card">
+                    <h4>Apoio Local</h4>
+                    <p>Ao comprar do pequeno agricultor, você fortalece as famílias do campo e incentiva o comércio justo.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="encomendas" class="encomendas-container">
+        <h3>Monte sua Cesta da Semana</h3>
+        <p>Selecione o tamanho ideal para a sua casa e monte o pedido:</p>
+        
+        <div class="formulario-encomenda">
+            <label for="cesta">Escolha o tamanho da cesta:</label>
+            <select id="cesta">
+                <option value="pequena" data-preco="35">Cesta Pequena (Individual) - R$ 35,00</option>
+                <option value="media" data-preco="60" selected>Cesta Média (Família Pequena) - R$ 60,00</option>
+                <option value="grande" data-preco="90">Cesta Grande (Família Grande) - R$ 90,00</option>
+            </select>
+
+            <div class="total-box">
+                <span>Preço Estimado:</span>
+                <strong id="preco-total">R$ 60,00</strong>
+            </div>
+
+            <button id="btn-whatsapp">Pedir pelo WhatsApp 💬</button>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Sítio Raízes - Agricultura Familiar e Sustentável.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
